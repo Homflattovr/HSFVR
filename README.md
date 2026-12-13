@@ -2,7 +2,7 @@
 
 A VR mod for Starfield with real stereo rendering, motion controllers and a body.
 
-**OpenXR only.** The mod talks to your headset through OpenXR. OpenVR is not supported. SteamVR can be used only as an OpenXR runtime.
+**OpenXR only with only VDXR tested**
 
 Build of 2026-12-13.
 
@@ -16,13 +16,12 @@ Build of 2026-12-13.
 **Controllers**
 - Motion controllers with built-in gamepad emulation. No driver to install.
 - Button prompts match the buttons printed on your controllers.
-- Controllers are detected automatically (Quest Touch, Index, Vive, Windows Mixed Reality, Pico and others).
 
 **Weapons**
 - The weapon is in your hand and shoots where it points.
 - Two-handed hold, virtual stock, weapon sling.
 - Red dot aiming aid.
-- Scopes show a real magnified picture inside the scope. Reflex and holographic sights work as sights.
+- Scopes show a real magnified picture inside the scope. Reflex and holographic sights work as parallax sights.
 - Optional manual reload by hand gestures.
 
 **Body**
@@ -32,11 +31,7 @@ Build of 2026-12-13.
 **Menus and HUD**
 - Immersive Menu: game menus on a panel in the world, with a laser pointer.
 - Immersive HUD: watch and health on your left wrist, ammunition on the weapon.
-- The flashlight follows your head.
-
-**Ship and building**
-- Cockpit controls mapped to the controllers.
-- Ship decorating and outpost building stay in 3D.
+- Gesture for flashlights and scanner.
 
 **Comfort**
 - Snap turn, movement direction from the head or the left hand, decoupled pitch.
@@ -46,8 +41,7 @@ All options are in the mod's menu: press **F11**.
 ## Requirements
 
 - Starfield on Steam, version **1.16.244**. Other versions are not tested and may not work.
-- A PC VR headset with an **OpenXR** runtime set as the active runtime (for example Virtual Desktop, Meta Quest Link, or SteamVR in OpenXR mode).
-- A high-end graphics card. The game is rendered twice per frame at headset resolution.
+- A PC VR headset with an **OpenXR** runtime set as the active runtime.
 
 Tested on a Quest 3 through Virtual Desktop. Other headsets are supported but not tested.
 
