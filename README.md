@@ -57,6 +57,10 @@ Tested on a Quest 3 through Virtual Desktop. Other headsets are supported but no
 4. Start Starfield.
 5. Press **F11** for the mod's menu.
 
+Nothing else is needed. Weapon reload data, scope and sight data, controller hand poses and the default settings are built into `dxgi.dll`. The mod writes its settings file `vr_config.txt` on first start.
+
+**Updating:** copy the two files again. Your settings are kept.
+
 **Game settings**
 - Frame Generation: off. It does not work with the mod.
 - VSync: off.
@@ -64,7 +68,7 @@ Tested on a Quest 3 through Virtual Desktop. Other headsets are supported but no
 - Motion Blur and Depth of Field: off.
 - Display: windowed.
 
-**Uninstall:** delete `dxgi.dll` and `openxr_loader.dll` from the Starfield folder. The mod's own settings and log are `vr_config.txt`, `vr_log.txt` and the `sfvr_*.txt` files in the same folder. You can delete them too.
+**Uninstall:** delete `dxgi.dll` and `openxr_loader.dll` from the Starfield folder. The mod also writes `vr_config.txt`, `vr_log.txt`, `vr_ui.ini` and `sfvr_*.txt` files there. You can delete them too.
 
 **If something goes wrong:** the mod writes `vr_log.txt` in the Starfield folder.
 
