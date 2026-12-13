@@ -1,11 +1,12 @@
 # Pushing a version tag (v0.1-alpha, v0.2, ...) makes a GitHub release with a zip of the mod.
-# Every release is a full release and becomes the latest one. Pushing a tag again (moved to a
-# newer commit) refreshes the zip of the release that already exists and keeps its text.
+# Every release is a full release: a push to main also turns any pre-release into a full
+# release and marks the newest release as the latest one.
 name: Release
 
 on:
   push:
     tags: ['v*']
+    branches: [main]
 
 permissions:
   contents: write
@@ -13,9 +14,12 @@ permissions:
 env:
   # The Starfield version the files in mod/ were built for.
   GAME_VERSION: "1.16.244"
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
 
 jobs:
   release:
+    if: startsWith(github.ref, 'refs/tags/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -29,21 +33,30 @@ jobs:
           (cd package && zip -9 -r "../HSFVR-${version}.zip" .)
           unzip -l "HSFVR-${version}.zip"
 
-      - name: Create or refresh the release
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Create the release
         run: |
           version="${GITHUB_REF_NAME#v}"
-          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
-            gh release upload "$GITHUB_REF_NAME" "HSFVR-${version}.zip" --clobber
-            gh release edit "$GITHUB_REF_NAME" --prerelease=false --latest
-          else
-            {
-              echo "Starfield VR mod, OpenXR only (tested with VDXR). Built for Starfield ${GAME_VERSION} on Steam."
-              echo
-              echo "**Install:** download \`HSFVR-${version}.zip\` below and unzip it into the Starfield folder, next to \`Starfield.exe\`. Press F11 in game for the mod's menu."
-              echo
-              echo "Details are in the [README](https://github.com/${GITHUB_REPOSITORY}#readme)."
-            } > notes.md
-            gh release create "$GITHUB_REF_NAME" "HSFVR-${version}.zip" --title "${version//-/ }" --latest --notes-file notes.md
+          {
+            echo "Starfield VR mod, OpenXR only (tested with VDXR). Built for Starfield ${GAME_VERSION} on Steam."
+            echo
+            echo "**Install:** download \`HSFVR-${version}.zip\` below and unzip it into the Starfield folder, next to \`Starfield.exe\`. Press F11 in game for the mod's menu."
+            echo
+            echo "Details are in the [README](https://github.com/${GITHUB_REPOSITORY}#readme)."
+          } > notes.md
+          gh release create "$GITHUB_REF_NAME" "HSFVR-${version}.zip" --title "${version//-/ }" --latest --notes-file notes.md
+
+  full-releases:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Turn pre-releases into full releases
+        run: |
+          gh release list --limit 100 --json tagName,isPrerelease --jq '.[] | select(.isPrerelease) | .tagName' | while read -r tag; do
+            echo "full release: $tag"
+            gh release edit "$tag" --prerelease=false
+          done
+          newest="$(gh release list --limit 1 --json tagName --jq '.[0].tagName // empty')"
+          if [ -n "$newest" ]; then
+            echo "latest: $newest"
+            gh release edit "$newest" --latest
           fi
