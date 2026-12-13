@@ -1,0 +1,45 @@
+# Pushing a version tag (v0.1-alpha, v0.2, ...) makes a GitHub release with a zip of the mod.
+# A tag with "alpha" or "beta" in its name becomes a pre-release.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+env:
+  # The Starfield version the files in mod/ were built for.
+  GAME_VERSION: "1.16.244"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make the zip
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          mkdir -p package/HSFVR-docs
+          cp mod/dxgi.dll mod/openxr_loader.dll package/
+          cp README.md LICENSE THIRD_PARTY_NOTICES.md package/HSFVR-docs/
+          (cd package && zip -9 -r "../HSFVR-${version}.zip" .)
+          unzip -l "HSFVR-${version}.zip"
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          pre=""
+          case "$version" in *alpha*|*beta*) pre="--prerelease" ;; esac
+          {
+            echo "Starfield VR mod, OpenXR only (tested with VDXR). Built for Starfield ${GAME_VERSION} on Steam."
+            echo
+            echo "**Install:** download \`HSFVR-${version}.zip\` below and unzip it into the Starfield folder, next to \`Starfield.exe\`. Press F11 in game for the mod's menu."
+            echo
+            echo "Details are in the [README](https://github.com/${GITHUB_REPOSITORY}#readme)."
+          } > notes.md
+          gh release create "$GITHUB_REF_NAME" "HSFVR-${version}.zip" --title "${version//-/ }" $pre --notes-file notes.md

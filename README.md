@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Build of 2026-12-13.
+Version 0.1 alpha.
 
 ## Features
 
@@ -47,8 +47,8 @@ Tested on a Quest 3 through Virtual Desktop. Other headsets are supported but no
 
 ## Install
 
-1. Download this repository (**Code > Download ZIP**) and unzip it.
-2. Copy the two files from the `mod` folder into the Starfield folder, next to `Starfield.exe`:
+1. Download the zip of the latest version from the [Releases page](https://github.com/Homflattovr/HSFVR/releases).
+2. Unzip it into the Starfield folder, next to `Starfield.exe`. The two files the mod needs are:
    - `dxgi.dll`
    - `openxr_loader.dll`
 
@@ -59,7 +59,7 @@ Tested on a Quest 3 through Virtual Desktop. Other headsets are supported but no
 
 Nothing else is needed. Weapon reload data, scope and sight data, controller hand poses and the default settings are built into `dxgi.dll`. The mod writes its settings file `vr_config.txt` on first start.
 
-**Updating:** copy the two files again. Your settings are kept.
+**Updating:** unzip the new version over the old one. Your settings are kept.
 
 **Game settings**
 - Frame Generation: off. It does not work with the mod.
