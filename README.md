@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.1 alpha.
+Version 0.1.1 alpha.
 
 ## Features
 
@@ -16,6 +16,7 @@ Version 0.1 alpha.
 **Controllers**
 - Motion controllers with built-in gamepad emulation. No driver to install.
 - Button prompts match the buttons printed on your controllers.
+- Valve Index: press the left trackpad for the game menu.
 
 **Weapons**
 - The weapon is in your hand and shoots where it points.
