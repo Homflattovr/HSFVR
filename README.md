@@ -6,6 +6,8 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 Version 0.1.1 alpha.
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
+
 ## Features
 
 **Rendering**
