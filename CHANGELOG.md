@@ -8,7 +8,9 @@ Not yet tested in a headset.
 - DLSS 310.9.16 comes with the mod, and the Display tab has a DLSS preset choice: J, K, L or M. K is the default.
 
 ### Fixes
-- Manual reload: bolts and charging handles are always pulled backward (Urban Eagle, Novalight, Old Earth Shotgun).
+- Manual reload: bolts and charging handles are always pulled backward (Urban Eagle, Novalight).
+- Pump shotguns (Old Earth Shotgun, Pacifier): after a shot the pump goes forward, then back, as in the game's own animation.
+- Old Earth Shotgun: B opens it, shells go in one at a time, and pulling the pump back (or B) closes it.
 - Manual reload: the Razorback and the Regulator have no rack any more. B opens them and drops the cylinder; with the new one in, B or a quick flip up or down closes them.
 - Manual reload: a B press made during an automatic reload no longer drops the magazine afterwards and leaves the weapon dead.
 - Manual reload: the magazine no longer gets stuck far from the weapon.
