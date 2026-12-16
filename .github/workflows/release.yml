@@ -14,6 +14,9 @@ permissions:
 env:
   # The Starfield version the files in mod/ were built for.
   GAME_VERSION: "1.16.244"
+  # NVIDIA's DLSS file shipped with the mod, taken from NVIDIA's own repository (too big to keep here).
+  DLSS_VERSION: "310.9.16"
+  DLSS_SHA256: "d00b5b0ab29c3ca101b70c3a5ecb3a01b7ef33766a3383a28a18623083e6123e"
   GH_TOKEN: ${{ github.token }}
   GH_REPO: ${{ github.repository }}
 
@@ -30,6 +33,10 @@ jobs:
           mkdir -p package/HSFVR-docs
           cp mod/dxgi.dll mod/openxr_loader.dll package/
           cp README.md CHANGELOG.md LICENSE THIRD_PARTY_NOTICES.md package/HSFVR-docs/
+          nvidia="https://raw.githubusercontent.com/NVIDIA/DLSS/v${DLSS_VERSION}"
+          curl -fsSL --retry 3 -o package/nvngx_dlss.dll "${nvidia}/lib/Windows_x86_64/rel/nvngx_dlss.dll"
+          echo "${DLSS_SHA256}  package/nvngx_dlss.dll" | sha256sum -c -
+          curl -fsSL --retry 3 -o package/HSFVR-docs/NVIDIA-DLSS-LICENSE.txt "${nvidia}/LICENSE.txt"
           (cd package && zip -9 -r "../HSFVR-${version}.zip" .)
           unzip -l "HSFVR-${version}.zip"
 

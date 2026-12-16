@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.1.2 alpha. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.1.3 alpha. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -14,6 +14,7 @@ Version 0.1.2 alpha. What changed: [CHANGELOG](CHANGELOG.md).
 - True stereo: both eyes are rendered by the game in the same frame.
 - 6DoF head tracking, roomscale, world scale.
 - Resolution scale, DLSS and TAA fix, optional foveated shading.
+- DLSS 310.9.16 included, with a choice of preset (J, K, L or M) in the Display tab. K is the default.
 
 **Controllers**
 - Motion controllers with built-in gamepad emulation. No driver to install.
@@ -51,9 +52,9 @@ Tested on a Quest 3 through Virtual Desktop. Other headsets are supported but no
 ## Install
 
 1. Download the zip of the latest version from the [Releases page](https://github.com/Homflattovr/HSFVR/releases).
-2. Unzip it into the Starfield folder, next to `Starfield.exe`. The two files the mod needs are:
-   - `dxgi.dll`
-   - `openxr_loader.dll`
+2. Unzip it into the Starfield folder, next to `Starfield.exe`. The files are:
+   - `dxgi.dll` and `openxr_loader.dll`: the mod.
+   - `nvngx_dlss.dll`: NVIDIA's DLSS 310.9.16. It replaces the game's older file; say yes when Windows asks. Skip it if you don't use DLSS.
 
    The usual folder is `C:\Program Files (x86)\Steam\steamapps\common\Starfield`.
 3. Start your headset's PC link and make sure its OpenXR runtime is the active one.
@@ -71,7 +72,7 @@ Nothing else is needed. Weapon reload data, scope and sight data, controller han
 - Motion Blur and Depth of Field: off.
 - Display: windowed.
 
-**Uninstall:** delete `dxgi.dll` and `openxr_loader.dll` from the Starfield folder. The mod also writes `vr_config.txt`, `vr_log.txt`, `vr_ui.ini` and `sfvr_*.txt` files there. You can delete them too.
+**Uninstall:** delete `dxgi.dll` and `openxr_loader.dll` from the Starfield folder. To get the game's own DLSS file back, use *Verify integrity of game files* in Steam. The mod also writes `vr_config.txt`, `vr_log.txt`, `vr_ui.ini` and `sfvr_*.txt` files there. You can delete them too.
 
 **If something goes wrong:** the mod writes `vr_log.txt` in the Starfield folder.
 

@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.1.3 alpha
+
+Not yet tested in a headset.
+
+### New
+- DLSS 310.9.16 comes with the mod, and the Display tab has a DLSS preset choice: J, K, L or M. K is the default.
+
+### Fixes
+- Manual reload: bolts and charging handles are always pulled backward (Urban Eagle, Novalight, Old Earth Shotgun).
+- Manual reload: the Razorback and the Regulator have no rack any more. B opens them and drops the cylinder; with the new one in, B or a quick flip up or down closes them.
+- Manual reload: a B press made during an automatic reload no longer drops the magazine afterwards and leaves the weapon dead.
+- Manual reload: the magazine no longer gets stuck far from the weapon.
+- Resting a hand on the charging handle no longer stops the weapon from firing.
+- Ship builder: left trigger and right stick up or down work as the D-pad.
+
 ## 0.1.2 alpha (2026-12-16)
 
 These changes were tested on the flat screen only, not yet in a headset.

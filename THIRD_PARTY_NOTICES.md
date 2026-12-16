@@ -21,6 +21,7 @@ The mod is built from these projects. Each one keeps its own license and copyrig
 | [nlohmann/json](https://github.com/nlohmann/json) | MIT |
 | [DirectX Tool Kit](https://github.com/microsoft/DirectXTK12) (Microsoft) | MIT |
 | [Streamline](https://github.com/NVIDIAGameWorks/Streamline) (NVIDIA) | MIT |
+| [DLSS](https://github.com/NVIDIA/DLSS) (NVIDIA), shipped as `nvngx_dlss.dll` | [NVIDIA RTX SDKs License](https://github.com/NVIDIA/DLSS/blob/main/LICENSE.txt) |
 | [FidelityFX SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (AMD) | MIT |
 | [ViGEmClient](https://github.com/nefarius/ViGEmClient) | MIT |
 | [CommonLibSF](https://github.com/mutars/CommonLibSF) (game structure headers) | GPL-3.0 with modding exception |
