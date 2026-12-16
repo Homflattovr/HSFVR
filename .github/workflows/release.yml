@@ -29,7 +29,7 @@ jobs:
           version="${GITHUB_REF_NAME#v}"
           mkdir -p package/HSFVR-docs
           cp mod/dxgi.dll mod/openxr_loader.dll package/
-          cp README.md LICENSE THIRD_PARTY_NOTICES.md package/HSFVR-docs/
+          cp README.md CHANGELOG.md LICENSE THIRD_PARTY_NOTICES.md package/HSFVR-docs/
           (cd package && zip -9 -r "../HSFVR-${version}.zip" .)
           unzip -l "HSFVR-${version}.zip"
 
@@ -42,7 +42,15 @@ jobs:
             echo "**Install:** download \`HSFVR-${version}.zip\` below and unzip it into the Starfield folder, next to \`Starfield.exe\`. Press F11 in game for the mod's menu."
             echo
             echo "Details are in the [README](https://github.com/${GITHUB_REPOSITORY}#readme)."
+            # This version's section of CHANGELOG.md ("## 0.1.2 alpha ..." for tag v0.1.2-alpha).
+            changes="$(awk -v t="## ${version//-/ }" 'index($0, t) == 1 { on = 1; next } on && /^## / { exit } on { print }' CHANGELOG.md)"
+            if [ -n "$changes" ]; then
+              echo
+              echo "## What's new"
+              echo "$changes"
+            fi
           } > notes.md
+          cat notes.md
           gh release create "$GITHUB_REF_NAME" "HSFVR-${version}.zip" --title "${version//-/ }" --latest --notes-file notes.md
 
   full-releases:

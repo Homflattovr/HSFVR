@@ -1,0 +1,32 @@
+# Changelog
+
+## 0.1.2 alpha (2026-12-16)
+
+These changes were tested on the flat screen only, not yet in a headset.
+
+### Fixes
+- Wrist HUD: the watch stays on the wrist when the game moves its compass after a menu closes.
+- Wrist HUD: no more flicker when a menu opens. The HUD goes back on the wrist once the menu is fully closed.
+- Scanner: its zoom now shows in the headset, in both eyes.
+- Hand positions checked against the game's own grip poses. Fixes the Lawgiver's left hand.
+- Two-handed aim follows where your left hand actually holds the weapon. The Grendel no longer turns aside.
+- Manual reload: the Razorback's cylinder is handled as a magazine, the Lawgiver's cover opens, and the Bridger's pump only counts when your left hand slides it. Pulling the trigger while the pump is due now lights up the pump.
+- Red dot: hidden only for the eye that looks through the scope. The other eye keeps it.
+- Pressing F10 (next to F11) no longer freezes the game for several seconds.
+
+### Changes
+- Building menu: placed lower by default, with new X and Y position sliders in the F11 menu.
+- F11 menu: every slider that is not at its default has a Reset button.
+
+### Controls
+- X on a prompt with a hold action (for example deleting an outpost beacon): holding X now does the game's action instead of opening the quickslot wheel.
+- Scanner: hold the left trigger and push either stick to zoom (works as the D-pad).
+- The F9 / F10 debug captures now need Ctrl (Ctrl+F9 / Ctrl+F10).
+
+## 0.1.1 alpha (2026-12-13)
+
+- Valve Index: press the left trackpad for the game menu.
+
+## 0.1 alpha (2026-12-13)
+
+- First release.
