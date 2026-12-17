@@ -1,11 +1,12 @@
 # Changelog
 
-## 0.1.3 alpha
+## 0.1.3 alpha (2026-12-17)
 
-Not yet tested in a headset.
+The fix for the invisible magazine is new and not yet tested in the game. The rest was in a build played in a headset, but not every fix was checked one by one.
 
 ### New
 - DLSS 310.9.16 comes with the mod, and the Display tab has a DLSS preset choice: J, K, L or M. K is the default.
+- The README has a Controls section: gestures, D-pad and all keybinds.
 
 ### Fixes
 - Manual reload: bolts and charging handles are always pulled backward (Urban Eagle, Novalight).
@@ -14,7 +15,7 @@ Not yet tested in a headset.
 - Manual reload: the Razorback and the Regulator have no rack any more. B opens them and drops the cylinder; with the new one in, B or a quick flip up or down closes them.
 - Manual reload: a B press made during an automatic reload no longer drops the magazine afterwards and leaves the weapon dead.
 - Manual reload: the magazine no longer gets stuck far from the weapon.
-- Manual reload: the magazine no longer stays invisible after one of the game's own reloads was cut short (Grendel and many others).
+- Manual reload: the magazine should no longer stay invisible after one of the game's own reloads was cut short (Grendel and many others).
 - Resting a hand on the charging handle no longer stops the weapon from firing.
 - Ship builder: left trigger and right stick up or down work as the D-pad.
 
