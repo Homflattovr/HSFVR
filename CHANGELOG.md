@@ -14,6 +14,7 @@ Not yet tested in a headset.
 - Manual reload: the Razorback and the Regulator have no rack any more. B opens them and drops the cylinder; with the new one in, B or a quick flip up or down closes them.
 - Manual reload: a B press made during an automatic reload no longer drops the magazine afterwards and leaves the weapon dead.
 - Manual reload: the magazine no longer gets stuck far from the weapon.
+- Manual reload: the magazine no longer stays invisible after one of the game's own reloads was cut short (Grendel and many others).
 - Resting a hand on the charging handle no longer stops the weapon from firing.
 - Ship builder: left trigger and right stick up or down work as the D-pad.
 
