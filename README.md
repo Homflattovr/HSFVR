@@ -76,6 +76,118 @@ Nothing else is needed. Weapon reload data, scope and sight data, controller han
 
 **If something goes wrong:** the mod writes `vr_log.txt` in the Starfield folder.
 
+## Controls
+
+Button names are those of Quest (Touch) controllers. On a Valve Index, X and Y are the left controller's A and B. Everything here is the default setup.
+
+### Gestures and D-pad
+
+**Gestures**
+
+| To do this | Do this |
+|---|---|
+| Hold the weapon | Hold the **right grip** at the weapon. Let go and it goes to the sling on your chest. |
+| Take it back | Reach to your chest and hold the **right grip**. |
+| Hold it with two hands | Hold the **left grip** at the foregrip, or at the grip of a pistol. |
+| Flashlight | With an empty hand, pull the **trigger** in front of your face. |
+| Scanner | With an empty hand, press the **grip** next to your right ear. |
+| Pick up, open, talk | Point your right hand at it and press the button shown (usually **A**). |
+| Watch and health | Turn your left wrist toward you. |
+| Ammunition | Tilt the weapon to see its side. |
+| Use a scope | Hold the weapon with both hands and bring the scope to your eye. |
+
+**Manual reload**
+
+1. Press **B**: the magazine drops.
+2. Take a new one at your left hip: hold the **left grip** or the **left trigger** there.
+3. Push it into the weapon.
+4. If the weapon was empty, grip the bolt or charging handle with the left hand, pull it back and let go. **B** does it too.
+
+- **B twice, quickly**: the game's own automatic reload.
+- **Pump shotguns**: after each shot, grip the pump with the left hand and work it. Old Earth Shotgun and Pacifier: forward, then back.
+- **Old Earth Shotgun**: B opens it, shells go in one at a time, and pulling the pump back (or B) closes it.
+- **Razorback, Regulator and Coachman**: B opens the weapon. Once it is loaded, close it with B or a quick flip up or down.
+
+**D-pad**
+
+VR controllers have no D-pad, so the sticks do it:
+
+| Where | D-pad |
+|---|---|
+| On foot | Hold **X**: the quickslot wheel opens. Pick with the **right stick**, **A** equips, **X** or **B** closes. |
+| Menus, dialogue, ship builder, building mode | Hold the **left trigger** and push either stick. |
+| Scanner | Hold the **left trigger** and push either stick. Up and down zoom. |
+| Pilot seat | Hold the **left trigger** and push the **left stick**: left and right pick a system, up and down change its power. |
+| Star map | No D-pad: the triggers zoom. |
+
+### All keybinds
+
+**On foot**
+
+| Control | Action |
+|---|---|
+| Left stick | Move |
+| Left stick click | Sprint |
+| Right stick left / right | Turn (snap turn by default) |
+| Right stick up | Jump, hold for the boost pack |
+| Right stick down | Crouch |
+| Right stick click | Melee |
+| Right trigger | Fire |
+| Right grip | Hold the weapon, let go for the sling |
+| Left grip | Hold the weapon with the second hand, take a magazine, work the bolt or pump |
+| A | Interact |
+| B | Drop the magazine. Twice: automatic reload. Crouch when no weapon is in your hand. |
+| X | Tap: the game's X action. Hold: quickslot wheel, or the hold action when the prompt on screen has one. |
+| Y | Jump, hold for the boost pack |
+| Menu button | Game menu |
+| Left grip + menu button | Change the view (first or third person) |
+
+Grenades and powers have no controller binding by default. To add one, close the game, set `CreationEngine_JoyAlternativeLayout=true` in `vr_config.txt`, and keep the left hand away from the weapon:
+- Left grip + right trigger: RB (grenade).
+- Left grip + left trigger: LB.
+- Left grip + both triggers: LB + RB (power).
+
+**Menus and building mode**
+
+| Control | Action |
+|---|---|
+| Right controller | Laser pointer on the menu panel |
+| Right trigger | Click |
+| Left grip / right grip | LB / RB: change tab, change lockpick |
+| Left trigger + stick | D-pad |
+| A, B, X, Y | As shown on screen |
+| Star map: right trigger | Short press: click. Hold: zoom in. |
+| Star map: left trigger | Zoom out |
+
+**Ship**
+
+| Control | Action |
+|---|---|
+| Left stick | Throttle and roll |
+| Right stick | Steer |
+| Left stick click | Boost |
+| Right stick click | Repair |
+| Right trigger | Weapon 1 |
+| Right grip | Weapon 2 |
+| Y | Weapon 3 |
+| Left grip, tap | Scanner |
+| Left grip, hold | Cruise mode |
+| Left grip + right trigger | Change flight mode. In cruise mode: autopilot. |
+| Left trigger + left stick | Ship power |
+| A, B, X | As shown on screen |
+
+**Mod menu**
+
+| Control | Action |
+|---|---|
+| F11, or both stick clicks together | Open or close the mod's menu |
+| Right trigger or A | Click |
+| Right stick up / down | Scroll |
+
+**Other controllers**
+- Valve Index: press the left trackpad for the menu button.
+- Vive wands: the trackpad is the stick. Press its bottom for A (right) or X (left), its outer side for B (right) or Y (left), its top for the stick click.
+
 ## Acknowledgments
 
 - [starfield2vr](https://github.com/mutars/starfield2vr) by mutars and its contributors, including [Fribur](https://github.com/Fribur/starfield2vr). This mod is built on it.
