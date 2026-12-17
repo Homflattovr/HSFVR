@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.1.3 alpha. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.1.4 alpha. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -89,6 +89,8 @@ Button names are those of Quest (Touch) controllers. On a Valve Index, X and Y a
 | Hold the weapon | Hold the **right grip** at the weapon. Let go and it goes to the sling on your chest. |
 | Take it back | Reach to your chest and hold the **right grip**. |
 | Hold it with two hands | Hold the **left grip** at the foregrip, or at the grip of a pistol. |
+| Throw a grenade | Left hand away from the weapon: hold the **left grip**, pull the **right trigger** to aim, let go to throw. |
+| Use a power | Left hand away from the weapon: hold the **left grip** and pull **both triggers**. |
 | Flashlight | With an empty hand, pull the **trigger** in front of your face. |
 | Scanner | With an empty hand, press the **grip** next to your right ear. |
 | Pick up, open, talk | Point your right hand at it and press the button shown (usually **A**). |
@@ -135,17 +137,14 @@ VR controllers have no D-pad, so the sticks do it:
 | Right trigger | Fire |
 | Right grip | Hold the weapon, let go for the sling |
 | Left grip | Hold the weapon with the second hand, take a magazine, work the bolt or pump |
+| Left grip + right trigger | Grenade (left hand away from the weapon) |
+| Left grip + both triggers | Power (left hand away from the weapon) |
 | A | Interact |
 | B | Drop the magazine. Twice: automatic reload. Crouch when no weapon is in your hand. |
 | X | Tap: the game's X action. Hold: quickslot wheel, or the hold action when the prompt on screen has one. |
 | Y | Jump, hold for the boost pack |
 | Menu button | Game menu |
 | Left grip + menu button | Change the view (first or third person) |
-
-Grenades and powers have no controller binding by default. To add one, close the game, set `CreationEngine_JoyAlternativeLayout=true` in `vr_config.txt`, and keep the left hand away from the weapon:
-- Left grip + right trigger: RB (grenade).
-- Left grip + left trigger: LB.
-- Left grip + both triggers: LB + RB (power).
 
 **Menus and building mode**
 

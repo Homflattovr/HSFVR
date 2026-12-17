@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.4 alpha
+
+Not yet tested in the game.
+
+### Controls
+- Grenades and powers now have buttons on foot. With the left hand away from the weapon, hold the left grip: the right trigger is the grenade, both triggers are the power. The F11 menu has a switch for it (Gestures).
+
 ## 0.1.3 alpha (2026-12-17)
 
 The fix for the invisible magazine is new and not yet tested in the game. The rest was in a build played in a headset, but not every fix was checked one by one.
