@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.4 alpha (2026-12-20)
+## 0.2 (2026-12-20)
 
 Grenades, physical hands and grabbing were played in a headset in earlier builds. The last changes to grabbing and to the builder buttons were tested on the flat screen only. Only Quest Touch controllers were tried by hand.
 
