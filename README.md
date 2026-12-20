@@ -27,6 +27,12 @@ Version 0.1.4 alpha. What changed: [CHANGELOG](CHANGELOG.md).
 - Red dot aiming aid.
 - Scopes show a real magnified picture inside the scope. Reflex and holographic sights work as parallax sights.
 - Optional manual reload by hand gestures.
+- Grenades thrown by hand: the equipped grenade hangs on your chest.
+
+**Hands**
+- Your hands, forearms and the weapon you hold are stopped by walls and tables, and push loose objects.
+- Grab loose objects with either hand, carry them, pass them from one hand to the other, throw them.
+- The fingers of an empty hand follow your trigger, grip and thumb.
 
 **Body**
 - Hands only, arms (IK), or full body with arms.
@@ -89,14 +95,27 @@ Button names are those of Quest (Touch) controllers. On a Valve Index, X and Y a
 | Hold the weapon | Hold the **right grip** at the weapon. Let go and it goes to the sling on your chest. |
 | Take it back | Reach to your chest and hold the **right grip**. |
 | Hold it with two hands | Hold the **left grip** at the foregrip, or at the grip of a pistol. |
-| Throw a grenade | Left hand away from the weapon: hold the **left grip**, pull the **right trigger** to aim, let go to throw. |
+| Throw a grenade | Take it from the left side of your chest with a **grip**, swing, let go. See *Grenades* below. |
 | Use a power | Left hand away from the weapon: hold the **left grip** and pull **both triggers**. |
+| Grab an object | Put a hand on it and hold that hand's **grip**. Let go to drop or throw it. |
+| Pass an object to the other hand | Put the other hand on it and hold that hand's **grip**, then let go with the first. |
 | Flashlight | With an empty hand, pull the **trigger** in front of your face. |
 | Scanner | With an empty hand, press the **grip** next to your right ear. |
 | Pick up, open, talk | Point your right hand at it and press the button shown (usually **A**). |
 | Watch and health | Turn your left wrist toward you. |
 | Ammunition | Tilt the weapon to see its side. |
 | Use a scope | Hold the weapon with both hands and bring the scope to your eye. |
+
+**Grenades**
+
+The grenade you have equipped hangs on the left side of your chest. The game's own grenade is what flies: damage, fuse and count are unchanged.
+
+1. Reach to the grenade and hold a **grip**: it is in that hand. Either hand works.
+2. Throw it as you would a ball and let go of the grip. It leaves along the motion of your hand.
+
+To aim instead of throwing by feel, hold the grenade in the right hand, hold the **left grip** and point with the left hand. An arc shows where the grenade will land. Let go of the right grip and it goes there.
+
+The F11 menu has a switch for the chest grenade, the strength of a throw and how far in front of the chest the grenade hangs. With the switch off, the grenade is on the left grip + right trigger instead.
 
 **Manual reload**
 
@@ -118,6 +137,7 @@ VR controllers have no D-pad, so the sticks do it:
 |---|---|
 | On foot | Hold **X**: the quickslot wheel opens. Pick with the **right stick**, **A** equips, **X** or **B** closes. |
 | Menus, dialogue, ship builder, building mode | Hold the **left trigger** and push either stick. |
+| In front of a container (loot list) | Hold the **left trigger** and push the **right stick** up or down. |
 | Scanner | Hold the **left trigger** and push either stick. Up and down zoom. |
 | Pilot seat | Hold the **left trigger** and push the **left stick**: left and right pick a system, up and down change its power. |
 | Star map | No D-pad: the triggers zoom. |
@@ -137,7 +157,8 @@ VR controllers have no D-pad, so the sticks do it:
 | Right trigger | Fire |
 | Right grip | Hold the weapon, let go for the sling |
 | Left grip | Hold the weapon with the second hand, take a magazine, work the bolt or pump |
-| Left grip + right trigger | Grenade (left hand away from the weapon) |
+| Either grip at the chest grenade | Take the grenade, let go to throw |
+| Either grip at a loose object | Grab it, let go to drop or throw |
 | Left grip + both triggers | Power (left hand away from the weapon) |
 | A | Interact |
 | B | Drop the magazine. Twice: automatic reload. Crouch when no weapon is in your hand. |
@@ -155,8 +176,10 @@ VR controllers have no D-pad, so the sticks do it:
 | Left grip / right grip | LB / RB: change tab, change lockpick |
 | Left trigger + stick | D-pad |
 | A, B, X, Y | As shown on screen |
-| Star map: right trigger | Short press: click. Hold: zoom in. |
-| Star map: left trigger | Zoom out |
+| Star map and ship builder: right trigger | Short press: click. Hold: zoom in. |
+| Star map and ship builder: left trigger | Zoom out. In the ship builder with a stick pushed it is the D-pad. |
+| Building mode: left trigger + right stick click | Change the view (first person or from above). A line on the HUD says so when building mode opens. |
+| Building mode: right stick click | The game's precise placement mode |
 
 **Ship**
 

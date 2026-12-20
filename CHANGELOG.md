@@ -1,11 +1,31 @@
 # Changelog
 
-## 0.1.4 alpha
+## 0.1.4 alpha (2026-12-20)
 
-Not yet tested in the game.
+Grenades, physical hands and grabbing were played in a headset in earlier builds. The last changes to grabbing and to the builder buttons were tested on the flat screen only. Only Quest Touch controllers were tried by hand.
+
+### New
+- Grenades are thrown by hand. The equipped grenade hangs on the left side of your chest: take it with a grip, swing, let go. With the grenade in the right hand, hold the left grip and point the left hand to see where it will land. The README explains the gesture.
+- Physical hands: your hands, forearms and the weapon you hold are stopped by walls and tables, and push loose objects.
+- Grab loose objects with either hand: put a hand on the object and hold the grip. The fingers close around it. You can carry it, pass it to the other hand and throw it.
+- The fingers of an empty hand follow your trigger, grip and thumb.
+- A weapon in the sling shows on your chest right after loading.
 
 ### Controls
-- Grenades and powers now have buttons on foot. With the left hand away from the weapon, hold the left grip: the right trigger is the grenade, both triggers are the power. The F11 menu has a switch for it (Gestures).
+- Powers: with the left hand away from the weapon, hold the left grip and pull both triggers.
+- Loot lists: hold the left trigger and push the right stick up or down to pick an item.
+- Ship builder: hold the right trigger to zoom in (a short press still clicks), pull the left trigger to zoom out.
+- Building mode: hold the left trigger and click the right stick to change the view. The right stick click alone is the game's precise placement mode. A line on the HUD names the buttons when building mode opens.
+
+### Fixes
+- Two-handed aim: the weapon no longer points aside depending on how the left hand took it (Maelstrom).
+- Manual reload: a magazine the game kept hidden is shown again (Grendel, laser rifles), and a magazine left far from the weapon goes back to its seat.
+- The body and magazines are drawn again when the renderer had hidden them.
+- Shadows of lamps are the same in both eyes, and the square cut-outs seen in the right eye's picture should be gone.
+- Wrist HUD and menu panel: their places are worked out from the shape of your headset's picture. They should now be in view on headsets where they were not.
+
+### Changes
+- New default positions for the sling and the body.
 
 ## 0.1.3 alpha (2026-12-17)
 
