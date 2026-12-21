@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.2.1. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.2.2. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -82,7 +82,7 @@ Nothing else is needed. Weapon reload data, scope and sight data, controller han
 
 **Uninstall:** delete `dxgi.dll` and `openxr_loader.dll` from the Starfield folder. To get the game's own DLSS file back, use *Verify integrity of game files* in Steam. The mod also writes `vr_config.txt`, `vr_log.txt`, `vr_ui.ini` and `sfvr_*.txt` files there. You can delete them too.
 
-**If something goes wrong:** the mod writes `vr_log.txt` in the Starfield folder.
+**If something goes wrong:** the mod writes `vr_log.txt` in the Starfield folder. The log names your Windows version, graphics card, screen, headset, the game's display settings and the path of the game folder. It stays on your disk until you share it.
 
 ## Controls
 

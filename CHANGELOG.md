@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.2 (2026-12-21)
+
+Only the log changes. Tested on the flat screen.
+
+### New
+- `vr_log.txt` now tells, near its top, your Windows version, graphics card and driver, and the game's own display settings (window mode, upscaler, dynamic resolution, frame generation, VSync and the like). It helps to find why something works on one computer and not on another. Nothing is sent anywhere: it is only written to the log file you choose to share.
+
 ## 0.2.1 (2026-12-21)
 
 Melee by hand and duck to sneak are new and little tested. Both have a switch in the F11 menu. The changes to the log were tested on the flat screen only.
