@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.2. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.2.1. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -28,6 +28,7 @@ Version 0.2. What changed: [CHANGELOG](CHANGELOG.md).
 - Scopes show a real magnified picture inside the scope. Reflex and holographic sights work as parallax sights.
 - Optional manual reload by hand gestures.
 - Grenades thrown by hand: the equipped grenade hangs on your chest.
+- Melee by hand: swing a blade to strike, hold it across your chest to block, punch with your fists, thrust a gun forward to bash.
 
 **Hands**
 - Your hands, forearms and the weapon you hold are stopped by walls and tables, and push loose objects.
@@ -37,6 +38,7 @@ Version 0.2. What changed: [CHANGELOG](CHANGELOG.md).
 **Body**
 - Hands only, arms (IK), or full body with arms.
 - T-pose calibration.
+- Duck in the room to sneak.
 
 **Menus and HUD**
 - Immersive Menu: game menus on a panel in the world, with a laser pointer.
@@ -97,6 +99,11 @@ Button names are those of Quest (Touch) controllers. On a Valve Index, X and Y a
 | Hold it with two hands | Hold the **left grip** at the foregrip, or at the grip of a pistol. |
 | Throw a grenade | Take it from the left side of your chest with a **grip**, swing, let go. See *Grenades* below. |
 | Use a power | Left hand away from the weapon: hold the **left grip** and pull **both triggers**. |
+| Melee attack | Swing the melee weapon. A fast, wide swing is a power attack. |
+| Block | Hold the melee weapon level across your upper chest. |
+| Punch | With your fists up and the **grip** closed, punch forward with either hand. |
+| Gun bash | Thrust the gun forward along its barrel. |
+| Sneak | Duck: lower your head about 26 cm. Stand up to leave sneak. The stick and **B** still work. |
 | Grab an object | Put a hand on it and hold that hand's **grip**. Let go to drop or throw it. |
 | Pass an object to the other hand | Put the other hand on it and hold that hand's **grip**, then let go with the first. |
 | Flashlight | With an empty hand, pull the **trigger** in front of your face. |

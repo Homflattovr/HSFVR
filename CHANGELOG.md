@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.1 (2026-12-21)
+
+Melee by hand and duck to sneak are new and little tested. Both have a switch in the F11 menu. The changes to the log were tested on the flat screen only.
+
+### New
+- Melee by hand: swing a melee weapon to strike (a fast, wide swing is a power attack), hold it level across your upper chest to block, punch with your fists, thrust a gun forward to bash. F11 has the switch, a switch for the gun bash and a sensitivity slider.
+- Duck to sneak: lowering your head in the room puts you in sneak, standing up leaves it. F11 has the switch and the height.
+
+### Fixes
+- `vr_log.txt` no longer holds zero bytes. They made a log sent as text stop 12 seconds after launch, so reports could not be read. With an older version, send the log as a zip.
+- `vr_log.txt` is about 1,000 lines shorter at the start and lists the mod's options near the top.
+- Opening and closing menus: DLSS is kept ready between the game and its menus, for a shorter hitch.
+- Wrist HUD: less work each frame once the watch is found.
+
 ## 0.2 (2026-12-20)
 
 Grenades, physical hands and grabbing were played in a headset in earlier builds. The last changes to grabbing and to the builder buttons were tested on the flat screen only. Only Quest Touch controllers were tried by hand.
