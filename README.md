@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.2.2. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.2.3. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -107,7 +107,7 @@ Button names are those of Quest (Touch) controllers. On a Valve Index, X and Y a
 | Grab an object | Put a hand on it and hold that hand's **grip**. Let go to drop or throw it. |
 | Pass an object to the other hand | Put the other hand on it and hold that hand's **grip**, then let go with the first. |
 | Flashlight | With an empty hand, pull the **trigger** in front of your face. |
-| Scanner | With an empty hand, press the **grip** next to your right ear. |
+| Scanner | With an empty hand, press the **grip** next to your ear, right hand at the right ear or left hand at the left ear. |
 | Pick up, open, talk | Point your right hand at it and press the button shown (usually **A**). |
 | Watch and health | Turn your left wrist toward you. |
 | Ammunition | Tilt the weapon to see its side. |

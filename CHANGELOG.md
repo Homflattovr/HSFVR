@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.3 (2026-12-21)
+
+Played one session in the headset. The causes given for the menu and the right eye are likely, not all confirmed.
+
+### New
+- The scanner gesture works on both sides: left grip at the left ear, like right grip at the right ear.
+- F11 menu, next to Fixed Foveated Shading: "Game's Adaptive Shading in the Centre". It is off by default (see below). Turn it on if you want the frame rate it gave.
+- `vr_log.txt` tells every 10 seconds where you are (on foot, pilot seat, in space, menu), how long the game waits for the headset each frame and how much graphics memory is in use, also in the pilot seat. It helps to explain a slow moment.
+
+### Fixed
+- Arms that stretched far forward in Full Body mode. The shoulder now goes with the hand before the arm gets longer, and what is left is shared by the upper arm and the forearm.
+- The weapon on the chest sling could only be gripped in front of the model. The grip zone is now on the weapon you see.
+- Immersive menus that opened off to one side after a head turn: the panel is placed in front of your eyes at the moment it opens.
+- Immersive menus where the two eyes did not match after quick changes of menu: both eyes of the background picture now use the cameras of the same frame.
+- Edges cut into squares in the right eye (bars, slats, thin shadows). With Fixed Foveated Shading on, everything inside the lens edge is now shaded at full rate, instead of leaving the centre to the game's own variable rate shading. This can cost a little frame rate.
+
 ## 0.2.2 (2026-12-21)
 
 Only the log changes. Tested on the flat screen.
