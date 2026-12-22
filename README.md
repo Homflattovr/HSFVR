@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.2.3. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.4. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -15,6 +15,7 @@ Version 0.2.3. What changed: [CHANGELOG](CHANGELOG.md).
 - 6DoF head tracking, roomscale, world scale.
 - Resolution scale, DLSS and TAA fix, optional foveated shading.
 - DLSS 310.9.16 included, with a choice of preset (J, K, L or M) in the Display tab. K is the default.
+- Experimental tab: quad-view foveated DLSS, a sharp picture for the centre of the lens and a lighter one for the rest. Off by default.
 
 **Controllers**
 - Motion controllers with built-in gamepad emulation. No driver to install.
@@ -24,6 +25,7 @@ Version 0.2.3. What changed: [CHANGELOG](CHANGELOG.md).
 **Weapons**
 - The weapon is in your hand and shoots where it points.
 - Two-handed hold, virtual stock, weapon sling.
+- Recoil in the hand, weaker with both hands on the weapon. F11 has the switch and the strength.
 - Red dot aiming aid.
 - Scopes show a real magnified picture inside the scope. Reflex and holographic sights work as parallax sights.
 - Optional manual reload by hand gestures.
@@ -34,6 +36,7 @@ Version 0.2.3. What changed: [CHANGELOG](CHANGELOG.md).
 - Your hands, forearms and the weapon you hold are stopped by walls and tables, and push loose objects.
 - Grab loose objects with either hand, carry them, pass them from one hand to the other, throw them.
 - The fingers of an empty hand follow your trigger, grip and thumb.
+- Healing by hand: a med pack hangs on your right chest.
 
 **Body**
 - Hands only, arms (IK), or full body with arms.
@@ -105,9 +108,11 @@ Button names are those of Quest (Touch) controllers. On a Valve Index, X and Y a
 | Gun bash | Thrust the gun forward along its barrel. |
 | Sneak | Duck: lower your head about 26 cm. Stand up to leave sneak. The stick and **B** still work. |
 | Grab an object | Put a hand on it and hold that hand's **grip**. Let go to drop or throw it. |
+| Loot an object you hold | Let go of it over your shoulder or behind your lower back. A short buzz tells when the hand is in place. |
 | Pass an object to the other hand | Put the other hand on it and hold that hand's **grip**, then let go with the first. |
+| Heal | Take the med pack from the right side of your chest with a **grip**, pull it off, then press it on your other forearm or on your chest until the pulse ends. |
 | Flashlight | With an empty hand, pull the **trigger** in front of your face. |
-| Scanner | With an empty hand, press the **grip** next to your ear, right hand at the right ear or left hand at the left ear. |
+| Scanner | With an empty hand, press the **grip** next to your ear, right hand at the right ear or left hand at the left ear. It works on foot, in the rover and in the pilot seat. |
 | Pick up, open, talk | Point your right hand at it and press the button shown (usually **A**). |
 | Watch and health | Turn your left wrist toward you. |
 | Ammunition | Tilt the weapon to see its side. |
@@ -134,7 +139,7 @@ The F11 menu has a switch for the chest grenade, the strength of a throw and how
 - **B twice, quickly**: the game's own automatic reload.
 - **Pump shotguns**: after each shot, grip the pump with the left hand and work it. Old Earth Shotgun and Pacifier: forward, then back.
 - **Old Earth Shotgun**: B opens it, shells go in one at a time, and pulling the pump back (or B) closes it.
-- **Razorback, Regulator and Coachman**: B opens the weapon. Once it is loaded, close it with B or a quick flip up or down.
+- **Razorback, Regulator and Coachman**: B opens the weapon. Once it is loaded, close it with B or a quick flip up or down. The Coachman takes as many shells as you fired.
 
 **D-pad**
 
@@ -165,6 +170,7 @@ VR controllers have no D-pad, so the sticks do it:
 | Right grip | Hold the weapon, let go for the sling |
 | Left grip | Hold the weapon with the second hand, take a magazine, work the bolt or pump |
 | Either grip at the chest grenade | Take the grenade, let go to throw |
+| Either grip at the med pack | Take it, let go to put it back |
 | Either grip at a loose object | Grab it, let go to drop or throw |
 | Left grip + both triggers | Power (left hand away from the weapon) |
 | A | Interact |
@@ -187,6 +193,7 @@ VR controllers have no D-pad, so the sticks do it:
 | Star map and ship builder: left trigger | Zoom out. In the ship builder with a stick pushed it is the D-pad. |
 | Building mode: left trigger + right stick click | Change the view (first person or from above). A line on the HUD says so when building mode opens. |
 | Building mode: right stick click | The game's precise placement mode |
+| Building mode, view from above | A ring shows where you point |
 
 **Ship**
 

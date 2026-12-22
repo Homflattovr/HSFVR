@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.4 (2026-12-22)
+
+Everything since 0.2.3. The build was played for an hour in the headset (Quest 3, Virtual Desktop). Many of the changes were otherwise tested on the flat screen only.
+
+### New
+- Weapon recoil: the weapon kicks up and back in your hand at each shot and settles again. Your view does not move. Both hands on the weapon make it weaker, and each kind of weapon has its own strength. F11 > Weapons & Gestures has the switch and the strength.
+- Healing by hand: a med pack hangs on the right side of your chest. Take it with a grip, pull it off and press it on your other forearm or on your chest. The used pack drops to the ground. At full health it is not used.
+- Let go of a held object over your shoulder or behind your lower back to loot it.
+- The scanner gesture (grip at an ear) also works in the rover and in the pilot seat.
+- Outpost building from above: a ring shows where you point.
+- Experimental tab in F11 with quad-view foveated DLSS, off by default. Each eye is upscaled as a sharp centre and a lighter whole view. It can lower the cost of DLSS at headset resolution, and it can cost more at low resolutions: the tab shows both times. Known problem: short flashes were seen around loading screens with it on.
+
+### Better
+- HUD and menus go to the headset on a layer of their own, so they stay sharp and steady when you turn your head. The HUD is drawn finer.
+- Opening and closing menus, loading and landing: the picture fades instead of flashing, and both eyes come back together.
+- Held objects follow the hand and your walking exactly, also aboard ships, and the fingers close on the object.
+- Melee: slashes and hard swings are told apart, and knives have a better hold.
+- The red dot looks more like a laser and gets smaller with distance.
+- Reload hints stay on the weapon.
+- Coachman: each barrel has its own shell. As many are thrown out, taken and put in as you fired.
+- Kodama: the hand takes the handle at the reload, not the moving cover.
+
+### Fixed
+- Shots that left beside the barrel when someone stood close in front of your eyes, or when a wall or the ground had turned the weapon.
+- Immersive HUD cut off: its parts are now found by asking the game's HUD, not by places measured on one headset.
+- Immersive menus that opened upside down in space.
+- Immersive HUD and menus on computers where the game does not run its sharpening pass. This comes from two players' logs and is not confirmed by them yet. The game's Sharpening is kept at 1% or more.
+- Memory: DLSS memory that the data menu used was kept for the whole session. It is now given back a minute after you leave the menu.
+- `vr_log.txt` tells once a minute how much memory the game uses.
+
 ## 0.2.3 (2026-12-21)
 
 Played one session in the headset. The causes given for the menu and the right eye are likely, not all confirmed.
