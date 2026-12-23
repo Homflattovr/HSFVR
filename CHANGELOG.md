@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.2 (2026-12-23)
+
+One fix, for players whose graphics memory still filled up with 0.4.1. It was tested on the flat screen only.
+
+### Fixed
+- Graphics memory that kept growing each time a menu was used, with DLSS at high headset resolutions. The game does not free large pieces of DLSS memory (above 128 MB), and 0.4.1 frees the DLSS memory of menus often, so about 1.5 GB was lost each time on a Pimax Dream Air with preset L. These pieces are now really freed. In a test at that headset's picture size, memory came back to 8.9 GB after each of three menu rounds, where it had climbed to 14.7 GB before. The player has not confirmed it yet.
+
 ## 0.4.1 (2026-12-23)
 
 A small update for a memory problem that a player reported. It was tested on the flat screen only.
