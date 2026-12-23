@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.5 (2026-12-23)
+
+Everything since 0.4.2. The author played it in the headset (Quest 3, Virtual Desktop) before the release, except for the default places of the panels, which were set afterwards from that session.
+
+### New
+- Spaceship HUD: holographic controls around the pilot seat. Take the throttle by your left leg with a grip and push or pull it. Touch the panel on your right with a fingertip to share the ship's power, with a plus and a minus for each system. The keys on your left are boost, cruise, scanner, star map, dock and repair.
+- F11 > HUD / Menu > Spaceship HUD has the switch, the place of each part and buttons to put them back.
+- Free arms in the pilot seat: your arms follow your controllers instead of the game's seated pose. Your arms and the panels are locked to the cabin, so they stay in place when the ship turns.
+- Powers by gestures of the empty left hand: palm push, palm lift, palm down and fist pull. The palm push uses the power selected in the game. The three others do nothing until you give each one a power in the new Powers tab of F11, where you can also practise.
+- When the game refuses a power, a line on the HUD says why, with the energy left.
+
+### Changed
+- While the Spaceship HUD is shown, holding the left grip no longer starts cruise mode: use the Cruise key. With the Spaceship HUD switched off, the left grip works as before.
+- The view no longer leans by itself into the ship's turns.
+- Scanner gesture: the hand must be right at the ear. A fist raised beside the head could open the scanner before.
+
+### Fixed
+- Valve Index controllers: sprinting that stopped at once. The stick's click can drop out while you push the stick, and the game takes its return as a second click. That is the likely cause of a player's report. The player has not confirmed the fix yet.
+- A weapon that was drawn before you sat down in a seat or a vehicle, or used a workbench, is drawn again afterwards. It could be missing from your chest.
+- The world behind a menu that leaned to one side, seen at a research station. The cause is likely, not proven.
+- `vr_log.txt` has new lines about the stick click and sprinting, and about the graphics memory of the game and of other programs.
+
 ## 0.4.2 (2026-12-23)
 
 One fix, for players whose graphics memory still filled up with 0.4.1. It was tested on the flat screen only.

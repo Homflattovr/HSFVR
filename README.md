@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.4.2. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.5. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -37,16 +37,19 @@ Version 0.4.2. What changed: [CHANGELOG](CHANGELOG.md).
 - Grab loose objects with either hand, carry them, pass them from one hand to the other, throw them.
 - The fingers of an empty hand follow your trigger, grip and thumb.
 - Healing by hand: a med pack hangs on your right chest.
+- Powers by gestures of the empty left hand. The Powers tab in F11 gives each gesture its power.
 
 **Body**
 - Hands only, arms (IK), or full body with arms.
 - T-pose calibration.
 - Duck in the room to sneak.
+- Free arms in the pilot seat.
 
 **Menus and HUD**
 - Immersive Menu: game menus on a panel in the world, with a laser pointer.
 - Immersive HUD: watch and health on your left wrist, ammunition on the weapon.
 - Gesture for flashlights and scanner.
+- Spaceship HUD: a throttle, a power panel and ship buttons around the pilot seat, worked with your hands.
 
 **Comfort**
 - Snap turn, movement direction from the head or the left hand, decoupled pitch.
@@ -101,7 +104,7 @@ Button names are those of Quest (Touch) controllers. On a Valve Index, X and Y a
 | Take it back | Reach to your chest and hold the **right grip**. |
 | Hold it with two hands | Hold the **left grip** at the foregrip, or at the grip of a pistol. |
 | Throw a grenade | Take it from the left side of your chest with a **grip**, swing, let go. See *Grenades* below. |
-| Use a power | Left hand away from the weapon: hold the **left grip** and pull **both triggers**. |
+| Use a power | Push your open left palm fast to the front. Or, with the left hand away from the weapon, hold the **left grip** and pull **both triggers**. See *Powers* below. |
 | Melee attack | Swing the melee weapon. A fast, wide swing is a power attack. |
 | Block | Hold the melee weapon level across your upper chest. |
 | Punch | With your fists up and the **grip** closed, punch forward with either hand. |
@@ -129,6 +132,27 @@ To aim instead of throwing by feel, hold the grenade in the right hand, hold the
 
 The F11 menu has a switch for the chest grenade, the strength of a throw and how far in front of the chest the grenade hangs. With the switch off, the grenade is on the left grip + right trigger instead.
 
+**Powers**
+
+These gestures are made with the empty left hand. The palm push uses the power selected in the game. The three others do nothing until you give each one a power in F11 > Powers. You can practise there: no power is used while the menu is open.
+
+| Gesture | How |
+|---|---|
+| Palm push | Open hand, palm flat to the front: push it away from you, fast. |
+| Palm lift | Open hand, palm facing up: raise it fast. |
+| Palm down | Open hand, palm facing the ground: press it down fast. |
+| Fist pull | Fist in front of you with the arm stretched out: pull it back fast. |
+
+**Spaceship HUD**
+
+These controls appear around the pilot seat while the game shows its own ship HUD. The sticks and buttons keep working.
+
+- **Throttle**, by your left leg: close a **grip** on the bar and push or pull it.
+- **Power panel**, on your right: touch plus or minus of a system with a fingertip.
+- **Ship keys**, on your left: boost, cruise, scanner, star map, dock and repair.
+
+Close to a panel your hand points its index by itself. F11 > HUD / Menu > Spaceship HUD has the switch and the place of each part.
+
 **Manual reload**
 
 1. Press **B**: the magazine drops.
@@ -151,7 +175,7 @@ VR controllers have no D-pad, so the sticks do it:
 | Menus, dialogue, ship builder, building mode | Hold the **left trigger** and push either stick. |
 | In front of a container (loot list) | Hold the **left trigger** and push the **right stick** up or down. |
 | Scanner | Hold the **left trigger** and push either stick. Up and down zoom. |
-| Pilot seat | Hold the **left trigger** and push the **left stick**: left and right pick a system, up and down change its power. |
+| Pilot seat | Hold the **left trigger** and push the **left stick**: left and right pick a system, up and down change its power. The Spaceship HUD does it by touch. |
 | Star map | No D-pad: the triggers zoom. |
 
 ### All keybinds
@@ -204,10 +228,10 @@ VR controllers have no D-pad, so the sticks do it:
 | Left stick click | Boost |
 | Right stick click | Repair |
 | Right trigger | Weapon 1 |
-| Right grip | Weapon 2 |
+| Right grip | Weapon 2, unless the hand is at the throttle or a panel of the Spaceship HUD |
 | Y | Weapon 3 |
 | Left grip, tap | Scanner |
-| Left grip, hold | Cruise mode |
+| Left grip, hold | Cruise mode, only with the Spaceship HUD switched off or not shown. Otherwise use its Cruise key. |
 | Left grip + right trigger | Change flight mode. In cruise mode: autopilot. |
 | Left trigger + left stick | Ship power |
 | A, B, X | As shown on screen |
