@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.1 (2026-12-23)
+
+A small update for a memory problem that a player reported. It was tested on the flat screen only.
+
+### Fixed
+- Graphics memory filling up in the menus with DLSS, on headsets whose picture width is not a multiple of 8. Each 3D view in a menu took its own DLSS memory, about 2 GB each on a Pimax Dream Air, until the game slowed to a crawl. These views no longer use DLSS, as was already the case on a Quest 3. The player has not confirmed it yet.
+- When the graphics card is nearly full, the DLSS memory of closed menus is given back after 10 seconds instead of a minute.
+- The world no longer shows for a moment between a question box (fast travel, for example) and the loading screen. Other short flashes around loading can remain.
+
+### Changed
+- Flashlight gesture: the hand must be right at the headset, within about 22 cm in front of your eyes. It was 40 cm.
+
 ## 0.4 (2026-12-22)
 
 Everything since 0.2.3. The build was played for an hour in the headset (Quest 3, Virtual Desktop). Many of the changes were otherwise tested on the flat screen only.
