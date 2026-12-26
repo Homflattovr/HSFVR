@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.6.1 (2026-12-26)
+
+Tested in the game on the flat screen with simulated hands, not in a headset. What could not be tested that way is listed at the end.
+
+### New
+- Surface map on the wrist: turn your left wrist toward you and touch **MAP** under the watch with your right index finger. The ground around you opens as a hologram in front of your chest, with places, objectives, your ship and your vehicle. Close a hand in it to move it, both hands to zoom and turn. Touch a place, then TRAVEL, then CONFIRM to fast travel. It follows the game's own rules for fast travel, and it works inside your landed ship too. F11 has a switch.
+- Immersive Helmet, still **experimental: only for testing, not intended for gameplay**, and off by default:
+  - The planet's temperature, name, oxygen, gravity and dangers are written on the left of the glass.
+  - Frost grows from the edges of the glass in great cold. An open hand wipes it off.
+  - Helmets are drawn with their real inside, and the joints between glass panels are thin.
+- New slider "Hands Inward / Outward" in F11 > Controllers & Calibration > Hands and Arms.
+
+### Fixed
+- Very low frame rate and climbing graphics memory after opening a menu, mostly right after a workbench.
+- The helmet stays on while you use the scanner and after it.
+- Star map in the cockpit: it no longer switches itself off when another mod changes the game's landing function. A player reported this.
+- Star map in the cockpit: when a jump cannot start because the grav drive has no power, the map says so.
+- Hands moved twice when `sfvr_controllers.txt` has an offset line and you do the T-pose or press "Hands on My Controllers". If you did the T-pose on 0.6 with such a line, do it once more.
+
+### Not tested yet
+- All of this in a headset, first of all the surface map and the helmet.
+- The new hand slider, and the offset line itself, in the game. Only their calculation was tested.
+- Frost that comes by itself: in the test it was switched on by hand, not by a cold planet.
+- The star map together with a mod that changes the landing function: tested without the real mod.
+
 ## 0.6 (2026-12-26)
 
 Everything since 0.5. The author played most of it in the headset (Quest 3, Virtual Desktop). The last changes were only tested on the flat screen, see "Not tried in a headset yet".

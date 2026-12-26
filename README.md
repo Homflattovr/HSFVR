@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.6. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.6.1. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -48,9 +48,10 @@ Version 0.6. What changed: [CHANGELOG](CHANGELOG.md).
 **Menus and HUD**
 - Immersive Menu: game menus on a panel in the world, with a laser pointer.
 - Immersive HUD: watch and health on your left wrist, ammunition on the weapon.
+- Surface map: a MAP button on your left wrist opens the ground around you as a hologram that you move, zoom and touch with your hands.
 - Gesture for flashlights and scanner.
 - Spaceship HUD: a throttle, a joystick, weapon keys, a power panel, ship buttons and a star map around the pilot seat, worked with your hands.
-- Immersive Helmet (**experimental, only for testing, not intended for gameplay**): look out of the helmet you wear, with rain, snow and dust on its glass that your hand wipes off. Off by default, in F11 > HUD / Menu.
+- Immersive Helmet (**experimental, only for testing, not intended for gameplay**): look out of the helmet you wear, with the planet's temperature and dangers on the glass, and rain, snow, dust and frost that your hand wipes off. Off by default, in F11 > HUD / Menu.
 
 **Comfort**
 - Snap turn, movement direction from the head or the left hand, decoupled pitch.
@@ -126,6 +127,7 @@ Button names are those of Quest (Touch) controllers. On a Valve Index, X and Y a
 | Scanner | With an empty hand, press the **grip** next to your ear, right hand at the right ear or left hand at the left ear. It works on foot, in the rover and in the pilot seat. |
 | Pick up, open, talk | Point your right hand at it and press the button shown (usually **A**). |
 | Watch and health | Turn your left wrist toward you. |
+| Surface map | Turn your left wrist toward you and touch **MAP** under the watch with your right index finger. See *Surface map* below. |
 | Ammunition | Tilt the weapon to see its side. |
 | Use a scope | Hold the weapon with both hands and bring the scope to your eye. |
 
@@ -150,6 +152,17 @@ These gestures are made with the empty left hand. The palm push uses the power s
 | Palm lift | Open hand, palm facing up: raise it fast. |
 | Palm down | Open hand, palm facing the ground: press it down fast. |
 | Fist pull | Fist in front of you with the arm stretched out: pull it back fast. |
+
+**Surface map**
+
+The map floats in front of your chest and stays with you when you walk. Touch **MAP** again, or **CLOSE**, to put it away.
+
+- **Move it**: close a **grip** in it and drag. Close both hands in it to zoom and turn.
+- **Choose a place**: touch its pin, or its line on the card at the right.
+- **Fast travel**: touch **TRAVEL**, then **CONFIRM**. When the game does not allow it, the card says why.
+- **Keys below it**: center on yourself, next objective, next place, your ship, north up, close.
+
+It needs *Immersive HUD* switched on. The scanner's own surface map still works. F11 > HUD / Menu has the switch *Surface Map on the Wrist*.
 
 **Spaceship HUD**
 
