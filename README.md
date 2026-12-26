@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.5. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.6. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -12,10 +12,10 @@ Version 0.5. What changed: [CHANGELOG](CHANGELOG.md).
 
 **Rendering**
 - True stereo: both eyes are rendered by the game in the same frame.
-- 6DoF head tracking, roomscale, world scale.
+- 6DoF head tracking, roomscale (steps in your room walk the character), world scale.
 - Resolution scale, DLSS and TAA fix, optional foveated shading.
 - DLSS 310.9.16 included, with a choice of preset (J, K, L or M) in the Display tab. K is the default.
-- Experimental tab: quad-view foveated DLSS, a sharp picture for the centre of the lens and a lighter one for the rest. Off by default.
+- Experimental tab, everything in it off by default: even frame pacing, drawing only what the headset's lenses show, foveated shading, and quad-view foveated DLSS (a sharp picture for the centre of the lens and a lighter one for the rest).
 
 **Controllers**
 - Motion controllers with built-in gamepad emulation. No driver to install.
@@ -49,7 +49,8 @@ Version 0.5. What changed: [CHANGELOG](CHANGELOG.md).
 - Immersive Menu: game menus on a panel in the world, with a laser pointer.
 - Immersive HUD: watch and health on your left wrist, ammunition on the weapon.
 - Gesture for flashlights and scanner.
-- Spaceship HUD: a throttle, a power panel and ship buttons around the pilot seat, worked with your hands.
+- Spaceship HUD: a throttle, a joystick, weapon keys, a power panel, ship buttons and a star map around the pilot seat, worked with your hands.
+- Immersive Helmet (**experimental, only for testing, not intended for gameplay**): look out of the helmet you wear, with rain, snow and dust on its glass that your hand wipes off. Off by default, in F11 > HUD / Menu.
 
 **Comfort**
 - Snap turn, movement direction from the head or the left hand, decoupled pitch.
@@ -89,6 +90,13 @@ Nothing else is needed. Weapon reload data, scope and sight data, controller han
 **Uninstall:** delete `dxgi.dll` and `openxr_loader.dll` from the Starfield folder. To get the game's own DLSS file back, use *Verify integrity of game files* in Steam. The mod also writes `vr_config.txt`, `vr_log.txt`, `vr_ui.ini` and `sfvr_*.txt` files there. You can delete them too.
 
 **If something goes wrong:** the mod writes `vr_log.txt` in the Starfield folder. The log names your Windows version, graphics card, screen, headset, the game's display settings and the path of the game folder. It stays on your disk until you share it.
+
+## Performance
+
+- **Frame generation:** the game's own does not work with the mod. The mod has been tested with [OFXR Bridge](https://github.com/tig3rmast3r/OFXR-Bridge), a separate program, set to Hybrid FidelityFX frame generation with its foveated DLSS on. The performance gain is good.
+- **One foveated DLSS at a time:** use OFXR Bridge's, or the mod's own in F11 > Experimental, not both.
+- With OFXR Bridge's foveated DLSS, leave *Draw Only What the Lenses Show* (F11 > Experimental) off, as it is by default. Together they can make parts of the picture blurry.
+- In the game's display settings, use DLSS upscaling. In F11 > Display, a lower Resolution Scale is faster.
 
 ## Controls
 
@@ -148,8 +156,14 @@ These gestures are made with the empty left hand. The palm push uses the power s
 These controls appear around the pilot seat while the game shows its own ship HUD. The sticks and buttons keep working.
 
 - **Throttle**, by your left leg: close a **grip** on the bar and push or pull it.
-- **Power panel**, on your right: touch plus or minus of a system with a fingertip.
+- **Joystick**, by your right leg: close a **grip** on it and lean it to steer. Its hand's trigger fires the first weapon, the other hand's trigger the second.
+- **Center panel**, ahead of you: speed, shield and hull, and a key for each weapon. A weapon fires as long as you touch its key.
+- **Power panel**, on your right: touch plus or minus of a system with a fingertip. It also shows the health of each system.
 - **Ship keys**, on your left: boost, cruise, scanner, star map, dock and repair.
+- **Cruise**: flip the three switches from red to green, then touch Cruise. In cruise, aim at a marker and touch Autopilot, or press **Y**.
+- **Star map**: the Map key opens a hologram over the middle console. Touch a star to choose it and again to see its planets. Close a hand in it to carry it, both hands to zoom. A jump starts once the grav drive has power. F11 has a switch to use the game's own map instead.
+
+While it is shown, most of the game's own cockpit HUD is hidden. F11 has a switch for that too.
 
 Close to a panel your hand points its index by itself. F11 > HUD / Menu > Spaceship HUD has the switch and the place of each part.
 
@@ -171,7 +185,7 @@ VR controllers have no D-pad, so the sticks do it:
 
 | Where | D-pad |
 |---|---|
-| On foot | Hold **X**: the quickslot wheel opens. Pick with the **right stick**, **A** equips, **X** or **B** closes. |
+| On foot | Hold **X**: the quickslot wheel opens. Pick with the **right stick**, **A** equips, **X** or **B** closes. Or hold the **left trigger**, then push the **right stick**. |
 | Menus, dialogue, ship builder, building mode | Hold the **left trigger** and push either stick. |
 | In front of a container (loot list) | Hold the **left trigger** and push the **right stick** up or down. |
 | Scanner | Hold the **left trigger** and push either stick. Up and down zoom. |
@@ -198,11 +212,13 @@ VR controllers have no D-pad, so the sticks do it:
 | Either grip at a loose object | Grab it, let go to drop or throw |
 | Left grip + both triggers | Power (left hand away from the weapon) |
 | A | Interact |
-| B | Drop the magazine. Twice: automatic reload. Crouch when no weapon is in your hand. |
+| B | Drop the magazine. Twice: automatic reload. Crouch when no weapon is in your hand. Hold: put the weapon away, or draw it. |
 | X | Tap: the game's X action. Hold: quickslot wheel, or the hold action when the prompt on screen has one. |
 | Y | Jump, hold for the boost pack |
 | Menu button | Game menu |
 | Left grip + menu button | Change the view (first or third person) |
+| Scanner open: left trigger + right stick click | Photo mode |
+| Scanner open: left trigger, then right trigger | Surface map |
 
 **Menus and building mode**
 

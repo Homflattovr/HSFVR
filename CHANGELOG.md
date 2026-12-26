@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.6 (2026-12-26)
+
+Everything since 0.5. The author played most of it in the headset (Quest 3, Virtual Desktop). The last changes were only tested on the flat screen, see "Not tried in a headset yet".
+
+### New
+- Spaceship HUD: a joystick by your right leg, a center panel with speed, shield, hull and a key for each weapon, the health of each ship system on the power panel, and most of the game's own cockpit HUD hidden (F11 has a switch).
+- Star map in the cockpit: the Map key opens a hologram that you touch and carry with your hands. It shows objectives, cities and your outposts. Jumps, travel and landings follow the rules of the game's own map.
+- Cruise: three switches to flip before the Cruise key works (F11 has a switch), and an Autopilot key that flies to the marker you aim at.
+- Immersive Helmet, **experimental: only for testing, not intended for gameplay**. Off by default, in F11 > HUD / Menu. On foot, where the suit is needed, you look out of the helmet you wear. Rain, snow and dust gather on its glass, and an open hand wipes them off.
+- Hold B on foot to put the weapon away, and again to draw it.
+- Roomscale: steps in your room walk the character, and walls stop you. The view recenters by itself once at the start.
+- Rover: a red dot where the vehicle's gun shoots.
+- Left trigger + right stick is the D-pad wherever nothing else uses it.
+- Shorter delay between your head and the picture (F11 > Display, on).
+- Experimental tab, everything off by default: even frame pacing, "Draw Only What the Lenses Show", and foveated shading, which moved there.
+
+### Changed
+- The HUD goes with your head on foot, so that it stays sharp when you turn. The main menu is much lighter to draw.
+- The laser pointer is drawn for each eye and is there in the main menu too. The dark sheet behind six menus is gone.
+- The hit marker hides together with the center crosshair.
+- With a scanner open, the right stick click alone no longer opens photo mode: hold the left trigger with it.
+- Foveated shading was on by default in 0.5. A setting that you already have is kept.
+
+### Fixed
+- Arms that looked too long after the T-pose calibration. The T-pose now moves the hands and the weapon onto your real palms and fits the arms to them. Do it once more to get this: without a new T-pose the hands stay where they were. New sliders in F11 > Controllers & Calibration > Hands and Arms.
+- Brief flashes of the whole picture with DLSS, mostly indoors.
+- The Manipulation skill: its order is aimed by looking, and the press that uses the skill no longer gives the order too.
+- A press of B during a freeze could put the weapon away.
+
+### Not tried in a headset yet
+- Landing and jumping from the cockpit's star map: one landing and one jump were done on the flat screen.
+- The new T-pose fit and the hand sliders.
+- "Draw Only What the Lenses Show" after its last corrections (stars in the right eye, and blurry parts together with OFXR Bridge's foveated DLSS). Leave it off if anything looks wrong.
+
 ## 0.5 (2026-12-23)
 
 Everything since 0.4.2. The author played it in the headset (Quest 3, Virtual Desktop) before the release, except for the default places of the panels, which were set afterwards from that session.
