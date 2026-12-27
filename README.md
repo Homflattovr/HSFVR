@@ -4,7 +4,7 @@ A VR mod for Starfield with real stereo rendering, motion controllers and a body
 
 **OpenXR only with only VDXR tested**
 
-Version 0.6.1. What changed: [CHANGELOG](CHANGELOG.md).
+Version 0.6.2. What changed: [CHANGELOG](CHANGELOG.md).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/homard47885)
 
@@ -225,6 +225,7 @@ VR controllers have no D-pad, so the sticks do it:
 | Either grip at a loose object | Grab it, let go to drop or throw |
 | Left grip + both triggers | Power (left hand away from the weapon) |
 | A | Interact |
+| A, after using Manipulation on someone | Give the order for the thing you look at. A cursor shows in the middle of your view. |
 | B | Drop the magazine. Twice: automatic reload. Crouch when no weapon is in your hand. Hold: put the weapon away, or draw it. |
 | X | Tap: the game's X action. Hold: quickslot wheel, or the hold action when the prompt on screen has one. |
 | Y | Jump, hold for the boost pack |

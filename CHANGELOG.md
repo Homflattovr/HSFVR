@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.6.2 (2026-12-27)
+
+Three problems that players reported. Tested in the game on the flat screen with simulated controllers, not in a headset.
+
+### Fixed
+- Manipulation: after the skill worked, there could be no cursor and no way to give the order, unless your right hand still pointed at the person. Now the order step always starts: the game's cursor shows in the middle of your view, look at an object and press **A**. It also shows with the crosshair switched off in the game's settings. Tested in the mission "Sabotage": DeMarcus and the door, the guard and the fan.
+- Other mods that read the controller (Starphone for example) saw D-pad presses when you only moved the left stick. They now see the same buttons as the game.
+- Valve Index: the left stick click starts the sprint more reliably. A click just before the push, or a stick that drops back for a moment, no longer loses the sprint while you keep the stick pressed in.
+
+### Good to know
+- Manipulation can fail, the scanner shows the chance. A person on whom it failed cannot be manipulated again. That is the game's own rule.
+- Right after the skill, the game can show a message that the person cannot or will not do that. You can still give the order.
+
+### Not tested yet
+- All of this in a headset, and the sprint with real Index controllers. If it still fails for you, please send your `vr_log.txt`.
+- The Starphone mod itself. Only what other mods read from the controller was checked.
+
 ## 0.6.1 (2026-12-26)
 
 Tested in the game on the flat screen with simulated hands, not in a headset. What could not be tested that way is listed at the end.
